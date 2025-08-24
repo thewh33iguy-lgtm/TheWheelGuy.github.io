@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Protected Site</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            display: none; /* Initially hidden */
+        }
+        .content {
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="content">
+    <h1>Welcome to My Secret Site</h1>
+    <p>This is the content of the protected website.</p>
+</div>
+
+<script>
+    // Set the correct password (this will be the password only you know)
+    const correctPassword = "123Passwordlol"; // Change this to your password
+
+    // Ask for password
+    let password = prompt("Enter the password:");
+
+    // Check if password is correct
+    if (password === correctPassword) {
+        // If correct, show the content
+        document.body.style.display = "flex";
+    } else {
+        // If incorrect, alert and refresh the page
+        alert("Incorrect password!");
+        window.location.reload(); // Refresh the page
+    }
+</script>
+
+</body>
+</html>
